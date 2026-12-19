@@ -13,14 +13,14 @@ import { lockBody, scrollToSection } from "./hooks";
 import { DOMAINS, PROJECTS } from "./data";
 
 type Mode = "light" | "dark";
-const MODE_KEY = "shubham-mode";
+const MODE_KEY = "shubham-mode-v2";
 
 export default function App() {
   const [mode, setMode] = useState<Mode>(() => {
     try {
-      return localStorage.getItem(MODE_KEY) === "dark" ? "dark" : "light";
+      return localStorage.getItem(MODE_KEY) === "light" ? "light" : "dark";
     } catch {
-      return "light";
+      return "dark";
     }
   });
   const [loading, setLoading] = useState(true);

@@ -11,15 +11,17 @@
     <meta name="author" content="Shubham Gayakwad" />
     <meta property="og:title" content="Shubham Gayakwad — Software Developer & Cybersecurity Student" />
     <meta property="og:description" content="Projects, experience, skills and certifications of Shubham Gayakwad." />
-    <meta name="theme-color" content="#E8E4E0" />
+    <meta name="theme-color" content="#1A1818" />
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%231A1818'/%3E%3Ctext x='24' y='31' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='19' fill='%23D6B26E'%3ESG%3C/text%3E%3C/svg%3E"
     />
     <script>
       try {
-        if (localStorage.getItem("shubham-mode") === "dark") document.documentElement.dataset.mode = "dark";
-      } catch (e) {}
+        if (localStorage.getItem("shubham-mode-v2") !== "light") document.documentElement.dataset.mode = "dark";
+      } catch (e) {
+        document.documentElement.dataset.mode = "dark";
+      }
     </script>
   </head>
   <body>
